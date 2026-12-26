@@ -67,7 +67,7 @@ PATTERNS THAT APPLY TO EVERY GROUP
 
 Giant headline as the center of the design:
 
-- The hero is often just one or two very large words ("Design", "Projects", "Travel", "Furniture"), with tight letter spacing and sometimes a closing period.
+- Use this in the hero only, within the type size limits below. The hero is often just one or two very large words ("Design", "Projects", "Travel", "Furniture"), with tight letter spacing and sometimes a closing period.
 - The supporting text below is small and light, so the size contrast is very strong.
 - The headline can overlap a photo: a person or product stands in front of some of the letters (mood board style).
 
@@ -108,6 +108,22 @@ FONTS
 - Make sure the font license allows commercial use, especially for templates that will be sold.
 - Use at most 2 font families: one for headlines, one for body text.
 
+TYPE SIZE LIMITS
+
+Big type is for one focal point. When everything is large, nothing stands out and the page feels like a poster instead of a website. Use these as starting limits on a laptop screen (1366 to 1920px wide), unless the user or DESIGN.md asks for something else:
+
+- Body text: 16 to 18px.
+- Navigation and buttons: 14 to 16px. Header height around 64 to 72px.
+- Main headline: 40 to 64px.
+- Section titles: 28 to 40px.
+- Item titles inside a section (service, project, value, question): 18 to 28px.
+- Quotes and mission statements: 20 to 32px.
+- Phone numbers, email addresses, and street names: 16 to 24px. They are information, not headlines.
+- Key figures: 32 to 56px.
+- Giant display word or year: at most one per screen, no larger than about 11rem (176px) and about one third of the screen height.
+
+"Giant headline" in this skill means that single focal point only. It never applies to section titles, list items, contact details, or footers. Names and item titles should not wrap onto two lines when there is room beside them.
+
 GRADIENTS
 
 - Gradients are fine, but only when they fit the context and the identity of the design, for example by following the brand color or the mood of the theme.
@@ -141,7 +157,9 @@ CHECKLIST
 Typography:
 
 - The font fits the mood of the design and does not feel generic.
-- The main headline is large and bold enough to hold the attention.
+- The main headline is large and bold enough to hold the attention, and it is the only very large text on the screen.
+- Every text role stays within the type size limits, checked on a real laptop size screenshot. Passing tests for overflow and contrast does not prove the sizes look right.
+- The header, hero headline, description, and main button are visible together on a laptop screen without feeling crowded.
 - Body text is at least 16px and grows slightly on wide screens.
 - Body text line height is around 1.5 to 1.7.
 - Paragraph lines are around 50 to 75 characters, also on wide monitors (limit the container width).
